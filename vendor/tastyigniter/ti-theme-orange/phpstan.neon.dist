@@ -1,0 +1,13 @@
+includes:
+    - ./vendor/larastan/larastan/extension.neon
+    - phpstan-baseline.neon
+
+parameters:
+    level: 5
+    paths:
+        - src/
+        - resources/
+    ignoreErrors:
+        - '#Method .*::render\(\) never returns .* so it can be removed from the return type#'
+        - '#Parameter \#1 \$view of function view expects view-string\|null, string given#'
+    treatPhpDocTypesAsCertain: false
